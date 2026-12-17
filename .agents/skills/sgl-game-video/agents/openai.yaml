@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video ve Ses"
+  short_description: "Kaydı analiz et veya gerçek araçla kurgu hazırla"
+  default_prompt: "$sgl-game-video Kaydı analiz et. Görüntü ve ses için ayrı zaman kodlarıyla 12 saniyelik bir kurgu planı çıkar."

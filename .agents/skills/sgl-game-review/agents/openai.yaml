@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review"
+  short_description: "Dosyalara yazmadan kanıtlı riskleri raporla"
+  default_prompt: "$sgl-game-review Mevcut farkı salt okunur incele. Başlatma ve olay aboneliği risklerini dosya ve satırla göster."

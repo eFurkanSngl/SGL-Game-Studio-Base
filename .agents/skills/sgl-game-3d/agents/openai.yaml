@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender ve 3D"
+  short_description: "Oyun modeli, pivot ve Unity aktarımını hazırla"
+  default_prompt: "$sgl-game-3d Oyun taşı için modelleme planı çıkar. Blender erişimini, pivotu, ölçeği ve aktarım kontrollerini belirt."

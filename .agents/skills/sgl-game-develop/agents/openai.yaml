@@ -1,0 +1,4 @@
+interface:
+  display_name: "Geliştirme"
+  short_description: "Unity değişikliğini uygula ve kapsamını doğrula"
+  default_prompt: "$sgl-game-develop Tahta yeniden oluşturulunca eski hücrelerin kalma nedenini bul, düzelt ve ilgili testi çalıştır."

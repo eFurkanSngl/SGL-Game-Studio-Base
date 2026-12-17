@@ -1,0 +1,4 @@
+interface:
+  display_name: "Öğrenme Günlüğü"
+  short_description: "Kendi açıklamanı ve kanıtını proje günlüğüne kaydet"
+  default_prompt: "$sgl-game-journal Bunu yaptım, not al. Tahta yeniden kurulurken eski hücreleri temizledim. Cihazda henüz denemedim."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mobil Pazarlama"
+  short_description: "İlk oturum veya reklam için ölçülebilir deney tasarla"
+  default_prompt: "$sgl-game-growth İlk üç saniye için iki oynanış açılışı öner. Hangi verinin kazananı göstereceğini yaz."

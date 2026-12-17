@@ -1,0 +1,4 @@
+interface:
+  display_name: "CI/CD ve Mağaza"
+  short_description: "Build, imza ve mağaza teslimini ayrı doğrula"
+  default_prompt: "$sgl-game-release Android ve iOS iş akışlarını oku. Build, imza ve mağaza kanıtlarını ayır. Hiçbir iş akışını tetikleme."

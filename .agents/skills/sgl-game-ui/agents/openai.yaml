@@ -1,0 +1,4 @@
+interface:
+  display_name: "Görsel ve UI"
+  short_description: "Özgün sprite, ikon ve mobil HUD tasarla"
+  default_prompt: "$sgl-game-ui Seviye HUD’ını dar telefonda incele. Hedef ve hamle sayısı için normal, basılı ve pasif durumları tasarla."

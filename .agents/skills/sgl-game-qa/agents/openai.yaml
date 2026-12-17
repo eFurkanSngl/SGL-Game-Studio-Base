@@ -1,0 +1,4 @@
+interface:
+  display_name: "Oyun Testi"
+  short_description: "Oyun akışını test et ve hataları kanıtla"
+  default_prompt: "$sgl-game-qa Yeniden başlatmayı iki kez dene. Erişebildiğin ortamı ve beklenen ile gözlenen sonucu raporla."

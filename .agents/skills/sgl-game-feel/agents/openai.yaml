@@ -1,0 +1,4 @@
+interface:
+  display_name: "Oyun Hissi"
+  short_description: "Eylem, zamanlama ve geri bildirimi iyileştir"
+  default_prompt: "$sgl-game-feel Taşı bırakma anını incele. Girdi, yerleşme ve başarı geri bildirimini ayırıp tek bir iyileştirme öner."

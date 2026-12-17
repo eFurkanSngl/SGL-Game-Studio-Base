@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kod Mentörü"
+  short_description: "Tek sistemi birlikte tasarla ve açıklamayı değerlendir"
+  default_prompt: "$sgl-game-mentor GridManager için önce girdiyi ve veri sahibini konuşalım. Kodu ben anlatınca ilerle."
