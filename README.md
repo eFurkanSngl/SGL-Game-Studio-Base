@@ -2,6 +2,12 @@
 
 Unity proje köküne taşınan 12 Codex becerisi ve 8 boş Markdown şablonu. Her oyun kendi kararlarını, sıradaki işlerini ve öğrenme notlarını tutar. Panel, sunucu, veritabanı ve kişisel Codex ayarı gerekmez.
 
+## Yeni: Game Design
+
+12. beceri [`$sgl-game-design`](.agents/skills/sgl-game-design/SKILL.md), erişebildiği referans oynanışının görüntü ve sesini zaman kodlarıyla inceler. Rakipte gözlemleneni kendi oyununun kararından ayırır. Seninle taş girdisi, desenler ve arka plan gibi seçenekleri tartışır; Oyun Hissi, Görsel ve UI, Mobil Pazarlama için üç ayrı taslak özeti `Docs/SGL/GAME-DESIGN.md` dosyasına hazırlar.
+
+**11 becerili sürümden geçiyorsan:** Güncel paketten aşağıdaki kurulumu tekrar çalıştırabilir veya yalnızca `sgl-game-design` klasörünü ve [yeni şablonu](Docs/SGL/Templates/GAME-DESIGN.template.md) elle ekleyebilirsin. Elle kurulumda `Docs/SGL/GAME-DESIGN.md` yoksa şablondan oluştur. Var olan beceri ve proje notlarını koru.
+
 ## İlk kurulum
 
 1. ZIP’i Unity projesinin **dışında** aç. İçindeki `SGL-Game-Studio-Base` klasörünü aç. `.agents` görünmüyorsa gizli öğeleri göster.
