@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Design"
+  short_description: "Oynanışı incele, tasarım kararları ve devir özeti çıkar"
+  default_prompt: "$sgl-game-design Referans kaydı zaman koduyla incele. Oyun girdisi, taş desenleri ve arka plan için seçenekleri tartışalım; Feel, UI ve Growth için üç taslak devir özeti çıkar."

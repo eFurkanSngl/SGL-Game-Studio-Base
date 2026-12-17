@@ -1,6 +1,6 @@
 # SGL Game Studio Base
 
-Unity proje köküne taşınan 11 Codex becerisi ve 7 boş Markdown şablonu. Her oyun kendi kararlarını, sıradaki işlerini ve öğrenme notlarını tutar. Panel, sunucu, veritabanı ve kişisel Codex ayarı gerekmez.
+Unity proje köküne taşınan 12 Codex becerisi ve 8 boş Markdown şablonu. Her oyun kendi kararlarını, sıradaki işlerini ve öğrenme notlarını tutar. Panel, sunucu, veritabanı ve kişisel Codex ayarı gerekmez.
 
 ## İlk kurulum
 
@@ -21,7 +21,7 @@ Unity proje köküne taşınan 11 Codex becerisi ve 7 boş Markdown şablonu. He
     $source = Join-Path $base '.agents\skills'
     $templates = Join-Path $base 'Docs\SGL\Templates'
     $skills = @(Get-ChildItem -LiteralPath $source -Directory -Force -Filter 'sgl-game-*')
-    if ($skills.Count -ne 11 -or !(Test-Path -LiteralPath $templates -PathType Container)) {
+    if ($skills.Count -ne 12 -or !(Test-Path -LiteralPath $templates -PathType Container)) {
         throw 'Open the extracted SGL-Game-Studio-Base folder first.'
     }
     $target = (Resolve-Path -LiteralPath (Read-Host 'Unity root') -ErrorAction Stop).ProviderPath
@@ -52,7 +52,7 @@ Unity proje köküne taşınan 11 Codex becerisi ve 7 boş Markdown şablonu. He
             Add-SglBaseDocument (Join-Path $s.FullName $file) (Join-Path $dest $file)
         }
     }
-    foreach ($name in 'AGENTS','PROJECT','DECISIONS','NEXT','LEARNING','WORK','LEO') {
+    foreach ($name in 'AGENTS','PROJECT','DECISIONS','NEXT','LEARNING','GAME-DESIGN','WORK','LEO') {
         $file = "$name.template.md"
         $from = Join-Path $templates $file
         Add-SglBaseDocument $from (Join-Path $target ('Docs\SGL\Templates\' + $file))
@@ -67,8 +67,8 @@ Unity proje köküne taşınan 11 Codex becerisi ve 7 boş Markdown şablonu. He
 
 ### Elle aktarım ve proje dosyaları
 
-- `.agents/skills/` altındaki 11 klasörden yalnız eksik olanları oyunun aynı yoluna taşı. Her klasörde `SKILL.md` ve `agents/openai.yaml` bulunur.
-- `Docs/SGL/Templates/` şablonlarını aynı yola kopyala. Aynı adlı bir hedef varsa koru. Aşağıdaki ilk beş dosyayı ancak hedef yoksa ilgili şablonun kopyasından oluştur. Dolu proje kayıtlarını şablonlara geri yazma.
+- `.agents/skills/` altındaki 12 klasörden yalnız eksik olanları oyunun aynı yoluna taşı. Her klasörde `SKILL.md` ve `agents/openai.yaml` bulunur.
+- `Docs/SGL/Templates/` şablonlarını aynı yola kopyala. Aynı adlı bir hedef varsa koru. Aşağıdaki ilk altı dosyayı ancak hedef yoksa ilgili şablonun kopyasından oluştur. Dolu proje kayıtlarını şablonlara geri yazma.
 - Mevcut `AGENTS.md` varsa yalnızca uyumlu maddeleri elle birleştir. `AGENTS.override.md` varsa aynı düzeyde öncelik ondadır. İki dosyayı da ezme.
 
 | Kaynak şablon | Oyun kökündeki hedef ve amaç |
@@ -78,6 +78,7 @@ Unity proje köküne taşınan 11 Codex becerisi ve 7 boş Markdown şablonu. He
 | DECISIONS.template.md | `Docs/SGL/DECISIONS.md` · gerekçe ve alternatiflerle teknik kararlar |
 | NEXT.template.md | `Docs/SGL/NEXT.md` · öncelik, başarı ölçütü ve kanıt |
 | LEARNING.template.md | `Docs/SGL/LEARNING.md` · tarihli öğrenme notları |
+| [GAME-DESIGN.template.md](Docs/SGL/Templates/GAME-DESIGN.template.md) | `Docs/SGL/GAME-DESIGN.md` · referans kanıtı, kararlar ve üç devir özeti |
 | [WORK.template.md](Docs/SGL/Templates/WORK.template.md) | Araştırma, GDD veya rakip analizi için elle kopyala |
 | [LEO.template.md](Docs/SGL/Templates/LEO.template.md) | Öncelik ve sonuç takibi için elle kopyala |
 
@@ -91,6 +92,7 @@ Ana kod sohbetini sürdürebilirsin. UI çalışması için aynı oyun kökünde
 | Geliştirme | `$sgl-game-develop Tahta yeniden oluşturulunca eski hücrelerin kalma nedenini bul, düzelt ve ilgili testi çalıştır.` |
 | Review | `$sgl-game-review Mevcut farkı salt okunur incele. Başlatma ve olay aboneliği risklerini dosya ve satırla göster.` |
 | Öğrenme Günlüğü | `$sgl-game-journal Bunu yaptım, not al. Tahta yeniden kurulurken eski hücreleri temizledim. Cihazda henüz denemedim.` |
+| Game Design | `$sgl-game-design Referans oynanışını zaman koduyla incele. Taş girdisi, ikon/desen ve arka plan için seçenekleri tartışalım; Feel, UI ve Growth için üç taslak devir özeti çıkar.` |
 | Mobil Pazarlama | `$sgl-game-growth İlk üç saniye için iki oynanış açılışı öner. Hangi verinin kazananı göstereceğini yaz.` |
 | Görsel ve UI | `$sgl-game-ui Seviye HUD’ını dar telefonda incele. Hedef ve hamle sayısı için normal, basılı ve pasif durumları tasarla.` |
 | Video ve Ses | `$sgl-game-video Kaydı analiz et. Görüntü ve ses için ayrı zaman kodlarıyla 12 saniyelik bir kurgu planı çıkar.` |
@@ -98,6 +100,10 @@ Ana kod sohbetini sürdürebilirsin. UI çalışması için aynı oyun kökünde
 | Oyun Testi | `$sgl-game-qa Yeniden başlatmayı iki kez dene. Erişebildiğin ortamı ve beklenen ile gözlenen sonucu raporla.` |
 | Oyun Hissi | `$sgl-game-feel Taşı bırakma anını incele. Girdi, yerleşme ve başarı geri bildirimini ayırıp tek bir iyileştirme öner.` |
 | CI/CD ve Mağaza | `$sgl-game-release Android ve iOS iş akışlarını oku. Build, imza ve mağaza kanıtlarını ayır. Hiçbir iş akışını tetikleme.` |
+
+### Game Design devirleri
+
+Referans gözlemi, kendi oyunumuzun kararı değildir. Tasarım sohbeti erişilen video ve ses kanallarını ayrı kaydeder, önce seçenekleri konuşur ve `Docs/SGL/GAME-DESIGN.md` içinde Feel, UI ve Growth için üç taslak özet hazırlar. Yalnızca kabul edilen karar ve ilgili devir özeti onaylı olur. Ardından yeni bir proje sohbetinde örneğin `$sgl-game-ui Docs/SGL/GAME-DESIGN.md içindeki Görsel ve UI devir özetini oku; yalnızca onaylı kapsamla ilerle.` yazabilirsin. Paket sohbet veya mesaj göndermez.
 
 ### “Bunu yaptım, not al” dediğimde
 
