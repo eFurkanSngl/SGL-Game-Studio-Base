@@ -1,0 +1,4 @@
+interface:
+  display_name: "Proje Yöneticisi"
+  short_description: "İlk sohbeti yönet, kapsamı ve yayın planını uzmanlarla paylaş"
+  default_prompt: "$sgl-game-manager Yeni oyuna başlıyoruz. Planı birlikte, birer soruyla dolduralım."

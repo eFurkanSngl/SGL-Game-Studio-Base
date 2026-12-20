@@ -1,6 +1,7 @@
 # Oyun Tasarımı
 
 - Proje kimliği:
+- PLAN.md kapsamı, karar no ve NEXT.md iş no
 - Tasarım sorusu, oyuncu hedefi ve hedef cihaz:
 - Durum: Taslak
 
@@ -20,9 +21,9 @@
 
 | Konu | Seçenekler ve ödünleşim | Taslak / Onaylı | Karar ve gerekçe | Kabul ölçütü / test |
 | --- | --- | --- | --- | --- |
-| Girdi ve taş durumları | | Taslak | | |
+| Girdi ve nesne durumları | | Taslak | | |
 | İkon, desen ve okunabilirlik | | Taslak | | |
-| Tahta, arka plan ve slotlar | | Taslak | | |
+| Oyun alanı, arka plan ve arayüz alanları | | Taslak | | |
 | Geri bildirim ve bir sonraki hamle | | Taslak | | |
 
 ## Devir özetleri
@@ -38,7 +39,7 @@
 
 - Durum: Taslak
 - Kapsam, kanıt ve sınırlar:
-- Taş durumları, desen/ikon, arka plan, kontrast ve slotlar:
+- Nesne durumları, desen/ikon, arka plan, kontrast ve arayüz alanları:
 - Ekran/durum ve kabul ölçütü:
 
 ### Mobil Pazarlama · `$sgl-game-growth`
