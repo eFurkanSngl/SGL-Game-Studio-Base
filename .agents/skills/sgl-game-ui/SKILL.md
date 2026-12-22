@@ -18,6 +18,14 @@ Ekranın oyuncuya hangi kararı verdirdiğini belirle. İlgili prefab, ekran gö
 3. HUD için safe area, uzun çeviri, renk dışında durum ipucu, normal/basılı/pasif durum ve hedef cihazda dokunma alanını ele al. Yerelleştirilebilir metni görselden ayır. Atlas boşluğu, PPU, pivot ve gerekiyorsa 9-slice sınırlarını ver.
 4. Üretim istenirse çalışan bir görsel üretici veya çizim aracıyla ana varlığı çıkar. Saydam kenarı açık ve koyu fonda kontrol et. Animasyon varsa ortak pivot ve kare kaymasını incele.
 
+## OpenGame GUI (isteğe bağlı)
+
+Görsel referans gerekiyorsa ve `opengame-gui` MCP bağlıysa kullan. Yalnız genel arama terimleri veya herkese açık referans kimliği gönder. Proje dosyası, ekran görüntüsü ve özel bilgi gönderme.
+
+HUD veya menü için `search_screens` ile ara, `get_screen` ile en fazla iki adayı incele. Bilgi sırasını karşılaştır. Dikey ekranda oyun alanını koruyarak bir yerleşim öner ve küçük ekranda nasıl sınanacağını yaz.
+
+Kullandığın sayfanın bağlantısını ver. Görseli veya klibi yapay zekâ üretimi konsept olarak etiketle. Gerçek oyun kanıtından ayrı tut. Araç veya uygun sonuç yoksa mevcut proje kanıtıyla devam et ve eksik kalan kontrolü belirt.
+
 ## Teslim
 
 Dosya, hedef ölçü, varyantlar, katmanlar ve Unity içe aktarma ayarları. Uygun araç yoksa sanat tarifi ve teknik şartname ver. Kaydedilmiş görseli ve Unity’de doğrulanan sonucu ayrı bildir.

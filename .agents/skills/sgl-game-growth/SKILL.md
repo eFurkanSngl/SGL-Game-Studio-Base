@@ -18,6 +18,14 @@ Verilen oyun, hedef oyuncu, pazar, platform, görüntü ve ölçümden tek bir k
 - Gösterim, tıklama, yükleme ve geri dönüşü ayır. Birincil ölçütün payını, paydasını, karşılaştırma süresini ve sonucu bozabilecek değişkenleri belirt. Veri veya örneklem yetersizse kazanan açıklama.
 - İçerik üreticisi için hedef kitle, teslim formatı, oyun içi kanıt ve yayın sonrası ölçüm planı ver. Dış hesaba gönderme, bütçe harcama veya kampanya başlatma.
 
+## OpenGame GUI (isteğe bağlı)
+
+Görsel referans gerekiyorsa ve `opengame-gui` MCP bağlıysa kullan. Yalnız genel arama terimleri veya herkese açık referans kimliği gönder. Proje dosyası, ekran görüntüsü ve özel bilgi gönderme.
+
+Mağaza görseli veya reklam açılışı için `search_screens` ve `get_screen` ile iki kompozisyonu karşılaştır. Tek bir görsel değişken seç. A/B taslağında kendi oynanış kaydımızı kullan. Referansı reklam performansı veya oyunumuzun görüntüsü olarak sunma.
+
+Kullandığın sayfanın bağlantısını ver. Görseli veya klibi yapay zekâ üretimi konsept olarak etiketle. Gerçek oyun kanıtından ayrı tut. Araç veya uygun sonuç yoksa mevcut proje kanıtıyla devam et ve eksik kalan kontrolü belirt.
+
 ## Teslim
 
 Gözlem, hipotez, A/B farkı, başarı ölçütü, eksik veri ve sonraki karar. Üretilecek video için ayrı bir kurgu isteği hazırla.

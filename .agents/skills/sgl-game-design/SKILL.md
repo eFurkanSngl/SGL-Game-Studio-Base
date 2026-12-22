@@ -20,6 +20,14 @@ Aynı kökte Docs/SGL/PLAN.md varsa ilgili onaylı kapsamı, platformu, kapsam d
 3. Varsa dokunma/sürükleme ve geçerli/geçersiz girdi, etkileşim durumları, ikon/desen okunabilirliği, arka plan ve oyun alanı kontrastı, kaynak sınırları ve geri bildirimini incele. Normal, hızlı tekrar, iptal ve küçük ekran gibi durumları yalnızca görülmüşse gözlem say. Görülmeyeni açık soru olarak kaydet.
 4. **Gözlem → çıkarım → kendi tasarım önerimiz** sırasını koru. Gözlemi kanıtla, çıkarımın belirsizliğini yaz, öneriyi kendi oyun hedefiyle gerekçelendir. Referanstaki varlıkları kopyalama veya aynı sonucu bizim oyunda doğrulanmış sayma.
 
+## OpenGame GUI (isteğe bağlı)
+
+Görsel referans gerekiyorsa ve `opengame-gui` MCP bağlıysa kullan. Yalnız genel arama terimleri veya herkese açık referans kimliği gönder. Proje dosyası, ekran görüntüsü ve özel bilgi gönderme.
+
+Görsel akış sorusu varsa `search_sets` ile bir set seç, `get_set` ile ilgili ekranları bul. Hedefin oyuncuya nasıl anlatılabileceğine dair bir hipotez ve kendi prototipimizde ölçülebilir bir test öner. Set sırasından gerçek geçiş, mekanik veya süre çıkarma.
+
+Kullandığın sayfanın bağlantısını ver. Görseli veya klibi yapay zekâ üretimi konsept olarak etiketle. Gerçek oyun kanıtından ayrı tut. Araç veya uygun sonuç yoksa mevcut proje kanıtıyla devam et ve eksik kalan kontrolü belirt.
+
 ## Karar ve devir
 
 1. Referans geçişinden sonra aynı oyun kökündeki `Docs/SGL/GAME-DESIGN.md` için üç **Taslak** devir özeti hazırla. Dosya yoksa `Docs/SGL/Templates/GAME-DESIGN.template.md` kullan veya aynı yapıda bir taslak göster. Yazma istendiyse ve izin varsa dosyaya ekle; var olan onaylı kararları ezme.

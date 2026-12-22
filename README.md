@@ -88,6 +88,21 @@ Günlük becerisi değişikliği anlayabiliyorsa yazma izniyle **yalnız o oyunu
 
 Sonra `$sgl-game-journal Bu projedeki tahta kararlarım zamanla nasıl değişti?` diye sor. Geçmiş sorgusu dosyayı değiştirmez. Yeni bir oyuna geçerken temiz ZIP’i kullan, farklı kimlik ver ve yeni sohbet aç. Diğer oyunun doldurulmuş belgelerini veya sohbet geçmişini aktarma. Bu bir çalışma kuralıdır. Teknik dosya izolasyonu için Codex’in açık klasör ve izin kapsamını ayrıca kontrol et.
 
+## OpenGame GUI ile görsel araştırma
+
+[OpenGame GUI](https://opengame.io/gui) isteğe bağlı bir referans kaynağıdır. UI/UX yerleşimleri karşılaştırır, Game Design bir fikri prototip testine dönüştürür, Marketing iki açılış tasarlar. QA yalnız seçilmiş referanstan kontrol maddesi çıkarır. Kabul ölçütünü proje belirler. Yapay zekâyla üretilen örnekler gerçek oynanış veya test kaydı sayılmaz.
+
+Kurulum betiği MCP ayarlarını değiştirmez. Bağlamak için Codex kullanıcı ayarlarında (`~/.codex/config.toml`) aşağıdaki bölümü bir kez tanımla. Herkese açık aramalar anahtar gerektirmez. Bu ayar kullanıcı düzeyindedir. Dört becerinin kullanım talimatı teknik erişim kısıtlaması sağlamaz.
+
+```toml
+[mcp_servers.opengame-gui]
+url = "https://gui.opengame.io/mcp"
+```
+
+Yeni oturumda `$sgl-game-ui OpenGame ile iki puzzle HUD örneği bul. Kaynak bağlantılarını ve dikey ekran için tek yerleşim önerini ver.` diyerek dene. Bağlantı yoksa beceriler proje içindeki örneklerle devam eder. [Araç listesi ve kullanım koşulları](https://github.com/opengamehq/game-ui-database)
+
+Mevcut projelerde `Install.ps1` kurulu becerileri korur. `.agents/skills/` altında `sgl-game-ui`, `sgl-game-design`, `sgl-game-growth` ve `sgl-game-qa` klasörlerindeki `SKILL.md` dosyalarının OpenGame bölümlerini yerel değişikliklerini koruyarak birleştir.
+
 ## İzinler ve araçlar
 
 **Review** yalnız okuma talimatıdır. Teknik koruma için ortamın izinlerini kontrol et. CLI’da oyun kökünden `codex --sandbox read-only --ask-for-approval never` ile yeni oturum açıp Review mesajını ver. Bu seçenekler kabuk komutlarını sınırlar. Yazabilen harici bağlantıları ayrıca kapalı tut. Uygulama bu kısıtı sunmuyorsa teknik garantiyi varsayma. Bu paket izin veya model ayarını değiştirmez.
@@ -99,7 +114,7 @@ Sonra `$sgl-game-journal Bu projedeki tahta kararlarım zamanla nasıl değişti
 | Blender ve 3D | Blender arayüzü, komutu veya doğrulanmış kontrol bağlantısı. Unity kontrolü için aktarım ortamı. | Modelleme planı veya çalıştırılmamış betik. Model dosyası yok. |
 | Oyun testi ve mağaza | Test için uygun build ve kontrol aracı. Teslim için yetkili iş akışı ve mağaza kanıtı. | Test planı veya yapılandırma incelemesi. Cihaz sonucu ve yayın doğrulanmaz. |
 
-Work ve Leo şablonlarında proje, görev, başarı ölçütü ve çıktı bağlantısını doldur. Paylaşmaya yetkili olduğun kısmı ilgili yere elle taşı. Geri gelen kanıtı aynı oyun kökünde değerlendir. Paket hiçbir servise bağlanmaz, anahtar istemez, paylaşım veya dağıtım başlatmaz.
+Work ve Leo şablonlarında proje, görev, başarı ölçütü ve çıktı bağlantısını doldur. Paylaşmaya yetkili olduğun kısmı ilgili yere elle taşı. Geri gelen kanıtı aynı oyun kökünde değerlendir. Kurulum hiçbir servise bağlanmaz, anahtar istemez, paylaşım veya dağıtım başlatmaz.
 
 ## Resmî başvuru
 

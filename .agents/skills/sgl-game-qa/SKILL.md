@@ -17,6 +17,14 @@ description: "Unity sahnesi, cihaz build’i, oyun akışı, hata tekrarı ve re
 - Ön koşuldan başlayarak normal akışı, bir sınır durumunu ve tekrarlı eylemi dene. Uygunsa arka plana alma, devam etme ve yeniden başlatmayı kapsa. Sonucu görünür durum, log veya doğrulama ile göster.
 - Sorunda en kısa tekrar adımlarını, görülme oranını, oyuncu etkisini ve ortamı belirt. Görüntüde kimlik bilgisi veya kişisel veri varsa paylaşma. Düzeltme sonrası aynı koşulu ve komşu davranışı tekrar sınamadan kapatma.
 
+## OpenGame GUI (isteğe bağlı)
+
+Görsel referans gerekiyorsa ve `opengame-gui` MCP bağlıysa kullan. Yalnız genel arama terimleri veya herkese açık referans kimliği gönder. Proje dosyası, ekran görüntüsü ve özel bilgi gönderme.
+
+Yalnız görsel QA için ekipçe seçilmiş OpenGame ekranını `get_screen` ile aç. Okunurluk, taşma veya kontrast için kontrol maddesi türet. Beklenen sonucu onaylı proje tasarımından al. Referanstan farkı tek başına hata sayma. Gerçek ekran veya build olmadan testi geçti sayma.
+
+Kullandığın sayfanın bağlantısını ver. Görseli veya klibi yapay zekâ üretimi konsept olarak etiketle. Gerçek oyun kanıtından ayrı tut. Araç veya uygun sonuç yoksa mevcut proje kanıtıyla devam et ve eksik kalan kontrolü belirt.
+
 ## Teslim
 
 Her senaryoya geçti, kaldı, engellendi veya çalıştırılmadı durumu ver. Beklenen, gözlenen, kanıt ve sonraki adımı yaz. Editör sonucunu cihaz sonucu olarak genelleme.
