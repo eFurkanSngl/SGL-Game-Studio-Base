@@ -33,3 +33,5 @@ Gözlem, hipotez, A/B farkı, başarı ölçütü, eksik veri ve sonraki karar. 
 ## StudioTools
 
 App Store Screenshots varsa yalnız gerçek oyun kareleriyle yerelleştirilmiş taslak hazırla. Otomatik proje kurma, yükleme veya yayınlama. Yoksa mevcut şablonda güvenli alan, açıklama, boyut ve PNG çıktısını her mağaza için denetle.
+
+İsteğe bağlı $app-store-screenshots adımına onaylı gerçek kareler, hedef mağaza, dil, sıralama ve tek mesaj ilet. Yan yana varyantları karşılaştır ve yeniden açılmış PNG kontrolünü raporla. Mevcut pazarlama kapsamını koru.

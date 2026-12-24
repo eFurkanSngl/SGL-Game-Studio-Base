@@ -2,15 +2,35 @@
 
 Oyun tarafında mevcut 13 proje rolü korunur. [UI kaynakları](../.agents/skills/sgl-game-ui/references/ui.md) UI ve Game Design içindir. [Web ve portföy](References.md) ayrı tutulur. Growth mağaza ekranlarını, 3D mobil FBX teslimini, Video reklam briefini, QA import ve render kanıtlarını yönetir. Ana Install.ps1 mevcut oyun dosyalarını güncellemez. Daha önce kurulu projelerde altı değişikliği karşılaştırarak birleştirin.
 
-## Tek isteğe bağlı kurulum
+## Kurulum seçenekleri
 
-Depo kökünden Python 3.11 ile `python -I StudioTools/install.py` çalıştırın. Codex'i yeniden açın. `$sgl-animation-studio 15 saniyelik oyun fragmanı için plan ve test karelerini hazırla.`
+Python 3.11 ve Git ile depo kökünden çalıştırın. Varsayılan kurulum ağ kullanmaz. Kaynak indiren seçenekler GitHub erişimi ve disk alanı gerektirir. Harici projelerin betikleri ve modelleri çalıştırılmaz. Codex'i yeniden başlatmadan önce üçüncü taraf talimatlarını inceleyin.
 
-Yalnızca SGL'nin [tek yönlendiricisi](sgl-animation-studio/SKILL.md) kurulur. On bölüm yerel çalışma kılavuzudur. Orijinal uzman paketleri veya çalıştırılabilir bağımlılıkları içermez. Önceden kurulu uzmanlar isteğe bağlıdır. Eski sgl-games-art rolü kurulmaz. Mevcut dosyalar değiştirilmez. Farklı sürümde kurulum durur. Kaynağın LF-normalize SHA-256 değeri kurucuda sabittir. Ağ, Git, model, token veya MCP değişikliği yoktur.
+| Komut | Kapsam |
+|---|---|
+| `python -I StudioTools/install.py` | Yalnız Animation Studio, çevrimdışı |
+| `python -I StudioTools/pack.py` | Animation Studio ve Web/App yönlendiricileri |
+| `python -I StudioTools/pack.py --pack web` | Web/App, Taste, frontend-design, Scroll Craft, App Store Screenshots ve Figma to Code |
+| `python -I StudioTools/pack.py --pack animation` | Tek yönlendirici ve on özgün Blender uzmanı |
+| `python -I StudioTools/pack.py --pack games` | Taste, mağaza, Vibe, procedural, model ve rig yardımcıları |
+| `python -I StudioTools/pack.py --pack all` | 21 sabit sürüm arşivi ve 18 beceri klasörü |
+| `python -I StudioTools/pack.py --pack all --tile-clubs "PROJE_KÖKÜ"` | Tam paket ve yalnız Tile Clubs için Rive 0.6.1 manifest kaydı |
+
+Unity kapalıyken gerçek kök dizini verin. [Rive](https://github.com/rive-app/rive-unity/tree/b2c19c636d5b98af539dcf7abb94c83f280633d4/package) Shader Graph 14.0.11 gerektirir. Kurucu manifest yedeği alır. Farklı Rive veya uyumsuz ana render paketi varsa durur. Unity yeniden açıldığında paket çözümlemesini, örnek .riv durum geçişlerini ve Android performansını test edin. Manifest kaydı başarılı runtime testine eşdeğer değildir.
+
+Ana 13 rol proje içinde kalır. Yardımcılar CODEX_HOME/skills dizinindedir. Mevcut farklı dosyalar korunur ve çakışma bildirilir. Yarım kalan kurulumda başarılı adımlar korunur. LFS içerikleri, npm bağımlılıkları, Blender eklentilerini etkinleştirme ve MCP ayarları kapsam dışıdır. Tripo yetkilendirmesini kullanıcı yönetir.
+
+- `$sgl-game-design Tile Clubs için üç hamlelik mekanik testi hazırla.`
+- `$sgl-game-growth App Store Screenshots ile iki yerelleştirilmiş taslak öner.`
+- `$sgl-animation-studio Oyun kaydından 15 saniyelik çekim planı hazırla.`
+- `$sgl-web-app Mobil üyelik akışını klavye ve hata durumlarıyla denetle.`
+
+[Animation Studio](sgl-animation-studio/SKILL.md) mevcut 29 film ve ComfyUI becerisini göreve göre çağırır. [Web/App](sgl-web-app/SKILL.md) oyun rollerinden bağımsızdır. `python -I StudioTools/test_pack.py` geçici yerel Git örnekleriyle kurulum mantığını sınar.
 
 ## Kaynak incelemesi
 
-Önceki b13c28b kurucusu hareketli dallar, doğrulanmamış yerel kopyalar ve toplu klasör kopyalama kullanıyordu. Aşağıdaki sürümlerde SKILL.md ve belirtilen çalıştırma gereksinimleri statik olarak tarandı. Bağımlılıkların tüm kodu incelenmedi. Hiçbiri otomatik kurulmaz. Bu liste izin listesi değildir. Üçüncü taraf lisansları kendi kaynaklarında geçerlidir.
+
+Önceki b13c28b kurucusu hareketli dallar, doğrulanmamış yerel kopyalar ve toplu klasör kopyalama kullanıyordu. Aşağıdaki sürümlerde SKILL.md ve belirtilen çalıştırma gereksinimleri statik olarak tarandı. Bağımlılıkların tüm kodu incelenmedi. Harici kaynaklar yalnız seçilen paketle indirilir. Üçüncü taraf lisansları kendi kaynaklarında geçerlidir.
 
 - [taste-skill](https://github.com/Leonxlnx/taste-skill/blob/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/skills/taste-skill/SKILL.md) — MIT, Node gate
 - [frontend-design](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md) — web, kapsam dışı

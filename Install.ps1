@@ -37,7 +37,9 @@ param([string]$UnityRoot = (Read-Host 'Unity root'))
     foreach ($s in $skills) {
         $dest = Join-Path $target ('.agents\skills\' + $s.Name)
         if (Test-Path -LiteralPath $dest) { Write-Output "Kept: $dest"; continue }
-        foreach ($file in 'SKILL.md','agents\openai.yaml') {
+        $documents = @('SKILL.md','agents\openai.yaml')
+        if ($s.Name -eq 'sgl-game-ui') { $documents += 'references\ui.md' }
+        foreach ($file in $documents) {
             Add-SglBaseDocument (Join-Path $s.FullName $file) (Join-Path $dest $file)
         }
     }

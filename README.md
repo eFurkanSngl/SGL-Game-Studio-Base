@@ -122,4 +122,4 @@ Codex, çalışma dizininden depo köküne kadar `.agents/skills` dizinlerini ta
 
 ## [StudioTools](StudioTools/README.md)
 
-13 proje rolüne bağlı UI, modelleme ve video kaynakları ile isteğe bağlı tek animasyon yönlendiricisi. Çevrimdışı kurulum ayrı tutulur.
+13 proje rolüne bağlı UI, modelleme ve video kaynakları ile isteğe bağlı tek animasyon yönlendiricisi. Game Design mekanikleri ve zorluk eğrisini yönetir. UI için Taste ve Rive, Growth için App Store Screenshots isteğe bağlıdır. Video, oyun reklamını Animation Studio'ya devreder. [Paket seçenekleri](StudioTools/README.md) içinde web ve uygulama tasarımı ayrı kurulur.

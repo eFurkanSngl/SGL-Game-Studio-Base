@@ -54,3 +54,14 @@ Başlangıç, temas, kesim ve son kareleri karşılaştır. Sorun için kare num
 ### three-d-finishing
 
 Başlık ve altyazı güvenli alanını doğrula. Mevcut FFmpeg varsa çıktıyı yeniden aç ve süre, FPS, çözünürlük ve senkronu raporla.
+
+## Ortak üretim paketi
+
+Önce erişimi doğrula. Her işte yalnız ilgili uzmanı seç. Erişim yoksa yukarıdaki yerel kılavuzları kullan. Kayıtları başarı kanıtı sayma. Model veya eklenti kurma, token isteme ve harici iş başlatma.
+
+- Senaryo, storyboard, karakter ve yönetim için ai-short-drama-production, ai-storyboard-director, character-asset, director-agent, female-image-aesthetics, produce-ai-video, prop-asset, scene-asset. Önce kısa plan ve devamlılık tablosu oluştur.
+- Görsel stile göre birini seç — cyberpunk-design, epic-design, fantasy-design, horror-design, noir-design, romance-design, war-design, wuxia-design.
+- Yerel 3D çekim için Blender MCP sahne bilgisini oku. Yukarıdaki başlıklarla aynı adlı 10 Blender uzmanından gerekeni kullan. Dış betikleri inceleme ve izin olmadan çalıştırma.
+- Yerel video için comfyui becerisi ve comfyui veya wangp MCP. Yalnız hazır ve boş kaynakları kullan. Wan2.2 ve SeedVR2 mevcutsa kullanıcıya ait ayrı çıktı klasöründe çalış. Harici sağlayıcılar krea, minimax-h3 ve seedance varsayılan olarak kapalı.
+- Yalnız özel düğüm geliştirme için comfyui-node-advanced, comfyui-node-basics, comfyui-node-datatypes, comfyui-node-frontend, comfyui-node-inputs, comfyui-node-lifecycle, comfyui-node-migration, comfyui-node-outputs, comfyui-node-packaging.
+- Kurgu için mevcut Remotion ve FFmpeg. Oyun reklamında sgl-game-video briefine dön. Gerçek dosya, sürüm ve ölçülen sonuçları sgl-game-qa için aktar. Tripo işlemleri kullanıcıya aittir.

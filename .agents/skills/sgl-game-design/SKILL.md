@@ -41,3 +41,5 @@ Kullandığın sayfanın bağlantısını ver. Görseli veya klibi yapay zekâ �
 ## StudioTools
 
 [UI referansları](../sgl-game-ui/references/ui.md) ve erişilebilir OpenGame örneklerini kullan. Oyuncu kararı, algılanan geri bildirim ve test ölçütünü UI ekibine ilet. Taste ve Rive önerileri opsiyoneldir.
+
+Öncelik temel mekanik, karar döngüsü, kazanma ve kaybetme koşulları, zorluk ve oynanış testidir. UI araştırması mekanik hipotezine bağlı ek bir adımdır. Tasarım örneğini mekanik doğrulaması sayma.

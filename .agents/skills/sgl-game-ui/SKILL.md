@@ -33,3 +33,5 @@ Dosya, hedef ölçü, varyantlar, katmanlar ve Unity içe aktarma ayarları. Uyg
 ## StudioTools
 
 [UI kaynakları](references/ui.md) içinden ekranın amacına göre iki örnek seç. OpenGame ile mekanik ve geri bildirim uyumuna bak. Taste (design-taste-frontend) varsa yalnız görsel hiyerarşiyi değerlendir. Rive yalnız mevcut runtime ve cihaz bütçesi uygunsa kullanılabilir. Varsayılan olarak mevcut Unity bileşenlerini koru.
+
+$design-taste-frontend ile yalnız görsel eleştiri al. Rive kullanılacaksa önce ayrı sahnede .riv yükleme, durum geçişleri, UI ölçekleme ve Android kare süresi ölç. Mevcut DOTween davranışlarını koru.

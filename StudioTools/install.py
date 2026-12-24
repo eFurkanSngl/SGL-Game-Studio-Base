@@ -6,7 +6,7 @@ import stat
 import tempfile
 
 NAME = "sgl-animation-studio"
-PIN = "3b5ccf8522a39ae992a7b8dc8b3cca848c2418e66a54912d1f33b5cfe507b92e"
+PIN = "4d83b6e633d495570e97acfd4195dc9b97e09cc249375fc2b1f042d666be441d"
 
 
 def check_path(path):
