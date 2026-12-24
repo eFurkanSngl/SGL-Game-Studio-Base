@@ -37,3 +37,7 @@ Kullandığın sayfanın bağlantısını ver. Görseli veya klibi yapay zekâ �
    - `$sgl-game-ui`: Nesne durumları, desen/ikon, oyun alanı/arka plan kontrastı, arayüz alanları ve küçük ekranda okunabilirlik; doğrulanacak ekran ve durumlar.
    - `$sgl-game-growth`: Gerçek oynanıştan gösterilebilir açılış fikri, test hipotezi, ölçüt ve yanıltıcı olmamak için gösterilmeyecek iddialar.
 4. Yalnızca onaylanmış kararın etkilediği özeti **Onaylı** yap; diğerleri taslak kalsın. Devir, proje içinde okunabilir kayıt ve kullanıcıya kopyalanabilir komut anlamına gelir. Başka sohbet açma, otomatik mesaj gönderme, varlık kopyalama veya kullanıcı istemeden uygulama yapma.
+
+## StudioTools
+
+[UI referansları](../sgl-game-ui/references/ui.md) ve erişilebilir OpenGame örneklerini kullan. Oyuncu kararı, algılanan geri bildirim ve test ölçütünü UI ekibine ilet. Taste ve Rive önerileri opsiyoneldir.

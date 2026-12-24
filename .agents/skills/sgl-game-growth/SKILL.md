@@ -29,3 +29,7 @@ Kullandığın sayfanın bağlantısını ver. Görseli veya klibi yapay zekâ �
 ## Teslim
 
 Gözlem, hipotez, A/B farkı, başarı ölçütü, eksik veri ve sonraki karar. Üretilecek video için ayrı bir kurgu isteği hazırla.
+
+## StudioTools
+
+App Store Screenshots varsa yalnız gerçek oyun kareleriyle yerelleştirilmiş taslak hazırla. Otomatik proje kurma, yükleme veya yayınlama. Yoksa mevcut şablonda güvenli alan, açıklama, boyut ve PNG çıktısını her mağaza için denetle.

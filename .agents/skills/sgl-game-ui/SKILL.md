@@ -29,3 +29,7 @@ Kullandığın sayfanın bağlantısını ver. Görseli veya klibi yapay zekâ �
 ## Teslim
 
 Dosya, hedef ölçü, varyantlar, katmanlar ve Unity içe aktarma ayarları. Uygun araç yoksa sanat tarifi ve teknik şartname ver. Kaydedilmiş görseli ve Unity’de doğrulanan sonucu ayrı bildir.
+
+## StudioTools
+
+[UI kaynakları](references/ui.md) içinden ekranın amacına göre iki örnek seç. OpenGame ile mekanik ve geri bildirim uyumuna bak. Taste (design-taste-frontend) varsa yalnız görsel hiyerarşiyi değerlendir. Rive yalnız mevcut runtime ve cihaz bütçesi uygunsa kullanılabilir. Varsayılan olarak mevcut Unity bileşenlerini koru.

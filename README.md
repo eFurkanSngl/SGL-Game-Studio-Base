@@ -119,3 +119,7 @@ Work ve Leo şablonlarında proje, görev, başarı ölçütü ve çıktı bağl
 ## Resmî başvuru
 
 Codex, çalışma dizininden depo köküne kadar `.agents/skills` dizinlerini tarar. [Beceri keşfi ve açık çağrı](https://developers.openai.com/codex/skills/), [AGENTS.md önceliği](https://developers.openai.com/codex/guides/agents-md/), [CLI izin seçenekleri](https://developers.openai.com/codex/cli/reference/) ve [yerel beceri listesi](https://developers.openai.com/codex/app-server/) için OpenAI belgelerine bak.
+
+## [StudioTools](StudioTools/README.md)
+
+13 proje rolüne bağlı UI, modelleme ve video kaynakları ile isteğe bağlı tek animasyon yönlendiricisi. Çevrimdışı kurulum ayrı tutulur.

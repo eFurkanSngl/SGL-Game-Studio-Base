@@ -1,142 +1,59 @@
-"""Run with Python 3.11 and Git. Does not run downloaded code."""
-import os, shutil, subprocess, sys
+"""Offline SGL animation router. Run with python -I install.py."""
+import hashlib
+import os
 from pathlib import Path
+import stat
+import tempfile
 
-base = Path(__file__).resolve().parent
-skills = Path(os.environ.get("CODEX_HOME") or Path.home()/".codex")/"skills"
-archive = Path.home()/"SGL-Resources"/"repos"
-repos = [
-  "Leonxlnx/taste-skill",
-  "nexu-io/open-design",
-  "anthropics/skills",
-  "superdesigndev/superdesign",
-  "DavidHDev/react-bits",
-  "magicuidesign/magicui",
-  "nateherkai/scroll-craft",
-  "MengTo/threeui",
-  "guillermolg00/morphicons",
-  "megh-bari/pattern-craft",
-  "kepano/flexoki",
-  "rektdeckard/departure-mono",
-  "microsoft/fluentui-emoji",
-  "ParthJadhav/app-store-screenshots",
-  "bernaferrari/FigmaToCode",
-  "TripoGrowthLab/vibe-3d-router",
-  "remi-kailli/blender-procedural-animation-skill",
-  "Arminando/GameRig",
-  "EatTheFuture/camera_shakify",
-  "VAST-AI-Research/TripoSG",
-  "Stability-AI/stable-fast-3d"
-]
-sources = [
-  [
-    "Leonxlnx/taste-skill",
-    "skills/taste-skill"
-  ],
-  [
-    "anthropics/skills",
-    "skills/frontend-design"
-  ],
-  [
-    "nateherkai/scroll-craft",
-    "plugins/nateherk-design/skills/scroll-craft"
-  ],
-  [
-    "ParthJadhav/app-store-screenshots",
-    "skills/app-store-screenshots"
-  ],
-  [
-    "bernaferrari/FigmaToCode",
-    "apps/web/public/agents/figma-to-code"
-  ],
-  [
-    "TripoGrowthLab/vibe-3d-router",
-    "skills/vibe-3d-router"
-  ],
-  [
-    "remi-kailli/blender-procedural-animation-skill",
-    "skills/procedural-blender-animation"
-  ],
-  [
-    "remi-kailli/blender-procedural-animation-skill",
-    "skills/three-d-modeling"
-  ],
-  [
-    "remi-kailli/blender-procedural-animation-skill",
-    "skills/three-d-rigging"
-  ],
-  [
-    "remi-kailli/blender-procedural-animation-skill",
-    "skills/three-d-body-animation"
-  ],
-  [
-    "remi-kailli/blender-procedural-animation-skill",
-    "skills/three-d-hands-contacts"
-  ],
-  [
-    "remi-kailli/blender-procedural-animation-skill",
-    "skills/three-d-staging"
-  ],
-  [
-    "remi-kailli/blender-procedural-animation-skill",
-    "skills/three-d-mise-en-scene"
-  ],
-  [
-    "remi-kailli/blender-procedural-animation-skill",
-    "skills/three-d-lookdev"
-  ],
-  [
-    "remi-kailli/blender-procedural-animation-skill",
-    "skills/three-d-quality-review"
-  ],
-  [
-    "remi-kailli/blender-procedural-animation-skill",
-    "skills/three-d-finishing"
-  ]
-]
-errors = []
+NAME = "sgl-animation-studio"
+PIN = "3b5ccf8522a39ae992a7b8dc8b3cca848c2418e66a54912d1f33b5cfe507b92e"
 
-def install(src):
-    dest = skills/src.name
-    if not (src/"SKILL.md").is_file():
-        raise ValueError(f"Missing {src}")
-    if dest.exists():
-        if not (dest/"SKILL.md").is_file():
-            raise ValueError(f"Check incomplete folder {dest}")
-        print("Preserved", dest)
-        return
-    if any(f.is_symlink() for f in src.rglob("*")):
-        raise ValueError(f"Review symbolic links in {src}")
-    shutil.copytree(src, dest)
-    print("Installed",dest)
 
-def git(*args):
-    return subprocess.check_output(["git", *map(str,args)],text=True).strip()
+def check_path(path):
+    if not path.is_absolute() or ".." in path.parts:
+        raise ValueError(path)
+    for part in [*reversed(path.parents), path]:
+        try:
+            info = part.lstat()
+        except FileNotFoundError:
+            continue
+        if stat.S_ISLNK(info.st_mode) or getattr(info, "st_file_attributes", 0) & 1024:
+            raise ValueError(f"Refusing redirection: {part}")
+
+
+def read(path):
+    check_path(path)
+    if not path.is_file() or path.stat().st_size > 20000:
+        raise ValueError(path)
+    data = path.read_bytes().replace(b"\r\n", b"\n")
+    if hashlib.sha256(data).hexdigest() != PIN:
+        raise ValueError(f"Different content, preserved: {path}")
+    return data
+
 
 def main():
-    skills.mkdir(parents=True,exist_ok=True)
-    archive.mkdir(parents=True,exist_ok=True)
-    for name in ["sgl-games-art","sgl-animation-studio"]:
-        install(base/name)
-    for repo in repos:
-        folder = archive/repo
-        url = "https://github.com/"+repo+".git"
-        try:
-            if not folder.exists():
-                folder.parent.mkdir(parents=True,exist_ok=True)
-                git("clone","--depth","1",url,folder)
-            if not (folder/".git").is_dir() or git("-C",folder,"remote","get-url","origin") != url:
-                raise ValueError(f"Check origin {folder}")
-            print(repo,git("-C",folder,"rev-parse","HEAD"))
-            for owner,path in sources:
-                if owner == repo:
-                    install(folder/path)
-        except (OSError,ValueError,subprocess.CalledProcessError) as exc:
-            errors.append(repo)
-            print(exc,file=sys.stderr)
-    if errors:
-        sys.exit("Incomplete: "+", ".join(errors))
-    print("Verified 21 checkouts and 18 skill folders. Restart Codex.")
+    data = read(Path(__file__).absolute().parent / NAME / "SKILL.md")
+    home = Path(os.environ.get("CODEX_HOME") or Path.home() / ".codex")
+    root = home / "skills"
+    target = root / NAME
+    check_path(target)
+    if target.exists():
+        read(target / "SKILL.md")
+        print("Verified existing router. No changes.")
+        return
+    root.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=root, prefix=".sgl-") as temp:
+        stage = Path(temp) / NAME
+        stage.mkdir()
+        (stage / "SKILL.md").write_bytes(data)
+        read(stage / "SKILL.md")
+        check_path(target)
+        if target.exists():
+            raise FileExistsError(target)
+        stage.rename(target)
+    read(target / "SKILL.md")
+    print("Installed SGL animation router with ten internal guides.")
+
 
 if __name__ == "__main__":
     main()

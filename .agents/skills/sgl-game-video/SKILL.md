@@ -21,3 +21,7 @@ description: "Oynanış kaydının görüntü ve ses analizi, zaman kodlu kurgu,
 ## Teslim
 
 Analiz tablosu veya gerçek dosya ve teknik bilgileri, uygulanan kontroller ve eksikler. Render aracı yoksa uygulanabilir çekim ve kurgu listesi ver, çıktı üretilmediğini belirt.
+
+## StudioTools
+
+3D çekim veya oyun reklamı için $sgl-animation-studio akışına oyun sürümü, izinli kayıtlar, hedef, süre, oran, FPS, ilk vuruş, CTA ve çıktı konumunu ilet. Oynanış ile temsili görüntüyü ayır. Kurgu kararını burada tut. Render kanıtını QA'ya gönder.

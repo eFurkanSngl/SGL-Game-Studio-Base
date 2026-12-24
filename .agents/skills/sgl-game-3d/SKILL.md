@@ -21,3 +21,7 @@ Mevcut teknik bütçeyi, kamera açısını, dünya ölçeğini, etkileşimi ve 
 ## Teslim
 
 Kaynak ve çıktı yolları, gerçek üçgen sayısı, ölçü, pivot, materyaller ve kontrol durumu. Blender erişimi yoksa modelleme tarifi veya talep edilen betiği ver. Betiğin çalışmadığını ve model üretilmediğini açıkla.
+
+## StudioTools
+
+Animasyon yönlendiricisinin procedural-blender-animation, three-d-modeling, three-d-rigging bölümlerini gerektiğinde kullan. Mobil mesh için üçgen, UV adası ve payı, texture çözünürlüğü ve bellek, LOD geçişi ve materyal sayısını proje bütçesiyle karşılaştır. FBX'i temiz Unity sahnesinde yeniden aç. Pivot, ölçek, rig, klip ve URP shader sonucunu sgl-game-qa için kaydet.

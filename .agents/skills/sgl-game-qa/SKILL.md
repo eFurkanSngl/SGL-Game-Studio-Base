@@ -28,3 +28,7 @@ Kullandığın sayfanın bağlantısını ver. Görseli veya klibi yapay zekâ �
 ## Teslim
 
 Her senaryoya geçti, kaldı, engellendi veya çalıştırılmadı durumu ver. Beklenen, gözlenen, kanıt ve sonraki adımı yaz. Editör sonucunu cihaz sonucu olarak genelleme.
+
+## StudioTools
+
+FBX'i boş test sahnesinde aç. Ölçek, yön, UV, doku, materyal, LOD, rig ve klipleri kontrol et. Renderı yeniden açarak çözünürlük, FPS, süre ve ilk/temas/son kareleri kaynakla karşılaştır. Her maddeyi geçti, kaldı veya denenmedi olarak kanıt yoluyla kaydet.

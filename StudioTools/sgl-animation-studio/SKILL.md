@@ -11,9 +11,46 @@ description: SGL Animation Studio oyun fragmanı, reklam, kısa film, Shorts, Bl
 4. three-d-lookdev ile ışık ve materyal testi yap. Düşük çözünürlükte animatik al. three-d-quality-review ile başlangıç, temas ve bitiş karelerini değerlendir.
 5. three-d-finishing ve mevcut Remotion araçlarıyla kurgu, başlık ve dışa aktarımı tamamla. Süre, kare sayısı, renk, kırpma ve okunabilirliği doğrula. Sahne, ön izleme ve finali ayrı tut.
 
-## Yardımcı kaynaklar
-- [Blender paketleri](https://github.com/remi-kailli/blender-procedural-animation-skill) — ana üretim.
-- [GameRig](https://github.com/Arminando/GameRig) — oyun rigleri. [Camera Shakify](https://github.com/EatTheFuture/camera_shakify) — takip kamerası. Eklenti etkinliğini kontrol et.
-- [TripoSG](https://github.com/VAST-AI-Research/TripoSG) ve [SF3D](https://github.com/Stability-AI/stable-fast-3d) — isteğe bağlı yerel modeller. Ağırlık ve GPU gereksinimlerini kontrol et.
-- [HUD](https://hudsandguis.com), [Rive](https://rive.app), [Lottie](https://lottiefiles.com) — ekran içi grafikler. Tam liste için sgl-games-art.
-- Tripo Studio MCP sonraki aşamada. Oturum açma, yükleme veya kredi tüketimi yapma.
+## İsteğe bağlı yerel araçlar
+
+Aşağıdaki SGL bölümlerini kullan. Aynı isimli uzman zaten kurulu ve güvenilir ise yalnız gerekli adımda çağır. Dış komutları, indirmeleri veya ağ işlemlerini otomatik başlatma. AI Film için mevcut director-agent, ai-storyboard-director, character-asset, scene-asset ve prop-asset arasından gerekeni seç. Mevcut comfyui ve wangp bağlantılarını ancak yetkili bir iş için kullan. Başka oturumun iş akışını, modellerini veya kuyruğunu değiştirme. Girdi yoksa eksikliği bildir.
+
+### procedural-blender-animation
+
+Plan, FPS, birim ve çekim sınırlarını sabitle. Kopya sahnede kaba hareketi kur. Tam render öncesi düşük çözünürlüklü animatik ile kadraj ve zamanı doğrula.
+
+### three-d-modeling
+
+Ön/yan referansla silueti eşleştir. Pivot, normal, UV ve yüz sayısını ölç. Hareketli parçaları ayır ve hedef kamera ölçeğinde karşılaştır.
+
+### three-d-rigging
+
+Kemik hiyerarşisi ile deformasyon kontrollerini ayır. Dinlenme, aşırı dönüş ve temas pozlarında ağırlık taşmasını kontrol et.
+
+### three-d-body-animation
+
+Ana pozları ve ağırlık aktarımını belirle. Ayak kilidi, hız eğrisi ve takip hareketini kare kare kontrol et.
+
+### three-d-hands-contacts
+
+Nesneye yaklaşma, tutuş ve bırakma karelerini işaretle. Parmak kesişimi, boşluk ve temas kaymasını yakın planda test et.
+
+### three-d-staging
+
+Her planda tek eylem belirle. Lens, bakış yönü ve giriş-çıkış noktalarını çiz. Sessiz animatikte mesajı test et.
+
+### three-d-mise-en-scene
+
+Planlar arası eksen, ekran yönü ve hız sürekliliğini kur. Kesimden önce ve sonra öznenin konumunu karşılaştır.
+
+### three-d-lookdev
+
+Ana ve dolgu ışığını ayrı dene. Parlak bölgeler, kontrast ve materyal ayrımını hedef ekranda kontrol et.
+
+### three-d-quality-review
+
+Başlangıç, temas, kesim ve son kareleri karşılaştır. Sorun için kare numarası, kanıt, düzeltme ve yeniden test sonucu ver.
+
+### three-d-finishing
+
+Başlık ve altyazı güvenli alanını doğrula. Mevcut FFmpeg varsa çıktıyı yeniden aç ve süre, FPS, çözünürlük ve senkronu raporla.
