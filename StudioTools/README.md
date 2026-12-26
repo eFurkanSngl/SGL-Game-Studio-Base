@@ -16,7 +16,7 @@ Python 3.11 ve Git ile depo kökünden çalıştırın. Varsayılan kurulum ağ 
 | `python -I StudioTools/pack.py --pack all` | 21 sabit sürüm arşivi ve 18 beceri klasörü |
 | `python -I StudioTools/pack.py --pack all --tile-clubs "PROJE_KÖKÜ"` | Tam paket ve yalnız Tile Clubs için Rive 0.6.1 manifest kaydı |
 
-Unity kapalıyken gerçek kök dizini verin. [Rive](https://github.com/rive-app/rive-unity/tree/b2c19c636d5b98af539dcf7abb94c83f280633d4/package) Shader Graph 14.0.11 gerektirir. Kurucu manifest yedeği alır. Farklı Rive veya uyumsuz ana render paketi varsa durur. Unity yeniden açıldığında paket çözümlemesini, örnek .riv durum geçişlerini ve Android performansını test edin. Manifest kaydı başarılı runtime testine eşdeğer değildir.
+Unity kapalıyken gerçek kök dizini verin. TileMatch ürün adı yalnız Tile Clubs 2 klasöründe kabul edilir. [Rive](https://github.com/rive-app/rive-unity/tree/b2c19c636d5b98af539dcf7abb94c83f280633d4/package) Shader Graph 14.0.11 gerektirir. Kurucu manifest yedeği alır. Farklı Rive veya uyumsuz ana render paketi varsa durur. Unity yeniden açıldığında paket çözümlemesini, örnek .riv durum geçişlerini ve Android performansını test edin. Manifest kaydı başarılı runtime testine eşdeğer değildir.
 
 Ana 13 rol proje içinde kalır. Yardımcılar CODEX_HOME/skills dizinindedir. Mevcut farklı dosyalar korunur ve çakışma bildirilir. Yarım kalan kurulumda başarılı adımlar korunur. LFS içerikleri, npm bağımlılıkları, Blender eklentilerini etkinleştirme ve MCP ayarları kapsam dışıdır. Tripo yetkilendirmesini kullanıcı yönetir.
 

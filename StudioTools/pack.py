@@ -184,8 +184,13 @@ def publish(src, name, local=False):
 def rive(project):
     p = safe(Path(project).absolute())
     settings = safe(p/"ProjectSettings"/"ProjectSettings.asset").read_text(encoding="utf-8-sig")
-    if not (safe(p/"Assets").is_dir() and re.search(r'(?im)^\s*productName:\s*["\x27]?tile[ _-]*clubs["\x27]?\s*$',settings)):
+    title = re.search(r'(?im)^\s*productName:[ \t]*["\x27]?([^"\x27\r\n]+)',settings)
+    name = title.group(1).strip().casefold() if title else ""
+    alias = name == "tilematch" and p.name.casefold() == "tile clubs 2"
+    if not safe(p/"Assets").is_dir() or not (alias or re.fullmatch(r"tile[ _-]*clubs",name)):
         fail("Expected Tile Clubs Unity project")
+    if (p/"Temp"/"UnityLockfile").exists():
+        fail("Close Unity before editing the project manifest")
     version = safe(p/"ProjectSettings"/"ProjectVersion.txt").read_text()
     v = re.search(r"m_EditorVersion: (\d+)\.(\d+)",version)
     if not v or tuple(map(int,v.groups())) < (2022,3):

@@ -39,6 +39,15 @@ with tempfile.TemporaryDirectory() as tmp:
     m['rive'](p)
     assert next(target.parent.glob('*.bak')).read_text()==original
     assert json.loads(target.read_text())['dependencies']['existing']=='1'
+    settings.write_text("productName: TileMatch")
+    try:m['rive'](p)
+    except ValueError:pass
+    else:raise AssertionError()
+    alias=home/"Tile Clubs 2"
+    p.rename(alias)
+    (alias/'Packages/manifest.json').write_text(original)
+    m['rive'](alias)
+    assert m['RIVE'] in (alias/'Packages/manifest.json').read_text()
     changed=home/'skills/sgl-web-app/SKILL.md'
     changed.write_text('private')
     with patch.object(sys,'argv',['pack']):
